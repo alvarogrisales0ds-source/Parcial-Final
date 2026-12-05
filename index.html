@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de vida - Alvarjo Jose Grisales Peña            </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container hoja my-4">
+        <div class="row g-0">
+
+            <!-- columna izquierda -->
+            <aside class="col-md-4 lateral">    <!--Bootstrap -->
+                <div class="text-center">
+                    <img src="FotoA.jpg" alt="Foto de Alvaro" id="perfil">
+                    <div id="iniciales" class="iniciales">AG</div>
+                </div>
+
+                <h3 class="titulo-lateral">Contacto</h3>
+                <ul class="lista-simple">
+                    <li><span>Ciudad:</span> Cali, Valle del Cauca</li>
+                    <li><span>Teléfono:</span> 318 205 8494</li>
+                    <li><span>Correo:</span> Alvarojose878@gmail.com</li>
+                </ul>
+
+                <h3 class="titulo-lateral">Habilidades</h3>
+                <div class="seccion habilidades">
+                    <span class="etiqueta">Cableado estructurado</span>
+                    <span class="etiqueta">Cisco</span>
+                    <span class="etiqueta">Microsoft Teams Rooms Pro</span>
+                    <span class="etiqueta">Sala de video conferencias</span>
+                </div>
+
+                <h3 class="titulo-lateral">Idiomas</h3>
+                <ul class="lista-simple">
+                    <li>Español - nativo</li>
+                    <li>Inglés - básico / lectura técnica</li>
+                </ul>
+
+                <h3 class="titulo-lateral">Hobbies</h3>
+                <ul class="lista-simple">
+                    <li>Escuchar música</li>
+                    <li>Ver series y películas</li>
+                    <li>Aprender cosas nuevas de tecnología</li>
+                </ul>
+            </aside>
+
+            <!-- columna derecha -->
+            <main class="col-md-8 principal">
+                <h1 id="titulo">Alvaro Jose Grisales Peña</h1>
+                <h2 id="subtitulo">Estudiante de tecnologia en Desarrollado  de Software</h2>
+
+                <section class="seccion">
+                    <h3>Perfil</h3>
+                    <p>
+                        Soy una persona responsable, organizad y con muchas ganas de aprender. Me gusta trabajar en equipo
+                        y entender bien los requerimientos de los proyectos para poder aportar ideas y soluciones. 
+                    </p>
+                </section>
+
+                <section class="seccion">
+                    <h3>Experiencia laboral</h3>
+
+                    <div class="item">
+                        <div class="d-flex justify-content-between flex-wrap">
+                            <strong> Cableado estructurado</strong>
+                            <span class="fecha">Actualmente</span>
+                        </div>
+                        <p class="lugar">Henkia - Smurfit Westrock</p>
+                        <ul>
+                            <li>Soporte a usuarios VIP</li>
+                            <li>Mantenimiento de Rack de Telecomunicaciones</li>
+                            <li>Configuracion de sala de automatizadas de Video Conferencia</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="seccion">
+                    <h3>Formación académica</h3>
+
+                    <div class="item">
+                        <div class="d-flex justify-content-between flex-wrap">
+                            <strong>Tecnología en Desarrollo de Software</strong>
+                            <span class="fecha">En curso</span>
+                        </div>
+                        <p class="lugar">Tecnologica Autonoma del Paficio UTAP</p>
+                    </div>
+
+                    <div class="item">
+                        <div class="d-flex justify-content-between flex-wrap">
+                            <strong>Bachiller académico</strong>
+                            <span class="fecha">2015</span>
+                        </div>
+                        <p class="lugar">Centro educativo Juan Carlos Garzon</p>
+                    </div>
+                </section>
+
+                <section class="seccion">
+                    <h3>¿Por qué estudio esta carrera?</h3>
+                    <p>
+                        Porque me llama la atencion todo lo que tiene que ver con cableado estructurado y quiero aprender sobre ello
+                        para poder ser un profesional.
+                    </p>
+                </section>
+
+                <section class="seccion">
+                    <h3>Expectativas al terminar</h3>
+                    <ul>
+                        <li>Seguir creciendo laboralmente y llegar a un cargo de más responsabilidad.</li>
+                        <li>Trabajar en proyectos grandes donde pueda aportar y aprender de otros.</li>
+                        <li>Seguir estudiando, tal vez una especialización.</li>
+                    </ul>
+                </section>
+
+                <!-- formulario de contacto -->
+                <section class="seccion contacto">
+                    <h3>Contáctame</h3>
+                    <p>Si te interesa mi perfil puedes dejarme un mensaje.</p>
+
+                    <form id="formularioContacto" novalidate>
+                        <div class="row">
+                            <div class="col-sm-6 mb-3">
+                                <label for="nombre" class="form-label">Nombre</label>
+                                <input type="text" id="nombre" class="form-control" required>
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <label for="correo" class="form-label">Correo</label>
+                                <input type="email" id="correo" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto</label>
+                            <select id="asunto" class="form-select" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="oferta">Oferta de trabajo</option>
+                                <option value="proyecto">Proyecto</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea id="mensaje" class="form-control" rows="4" required></textarea>
+                        </div>
+
+                        <p id="error" class="texto-error"></p>
+                        <button type="submit" class="btn btn-enviar">Enviar</button>
+                    </form>
+
+                    <div id="mensajeConfirmacion" class="mensaje-exito">
+                        Gracias por escribirme, te respondo lo más pronto posible.
+                    </div>
+                </section>
+            </main>
+
+        </div>
+    </div>
+
+    <footer id="pie"></footer>
+
+    <!-- boton de whatsapp, cambiar el numero en el href (57 + celular) -->
+    <a href="https://wa.me/573182058494?text=Hola,%20vi%20tu%20hoja%20de%20vida%20y%20me%20gustar%C3%ADa%20hablar%20contigo."
+        class="btn-whatsapp" target="_blank" title="Escríbeme por WhatsApp">
+        <svg viewBox="0 0 32 32" width="30" height="30" fill="white">
+            <path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.6-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1.8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z" />
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
